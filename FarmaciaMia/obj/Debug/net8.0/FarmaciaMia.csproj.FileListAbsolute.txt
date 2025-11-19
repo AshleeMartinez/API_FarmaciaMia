@@ -1,0 +1,8 @@
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\FarmaciaMia.csproj.AssemblyReference.cache
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\FarmaciaMia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\FarmaciaMia.AssemblyInfoInputs.cache
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\FarmaciaMia.AssemblyInfo.cs
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\FarmaciaMia.csproj.CoreCompileInputs.cache
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\FarmaciaMia.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\usuario\OneDrive\Escritorio\FarmaciaMia\FarmaciaMia\obj\Debug\net8.0\FarmaciaMia.MvcApplicationPartsAssemblyInfo.cache

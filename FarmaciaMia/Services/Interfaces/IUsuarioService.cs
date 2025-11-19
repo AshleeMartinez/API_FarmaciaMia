@@ -1,0 +1,11 @@
+﻿using FarmaciaMia.Models;
+
+namespace FarmaciaMia.Services.Interfaces
+{
+    public interface IUsuarioService
+    {
+        Task<Usuario?> ValidarUsuarioAsync(string usuario, string contrasena);
+        Task<string> GenerarTokenAsync(Usuario usuario);
+
+    }
+}

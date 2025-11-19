@@ -1,0 +1,1193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\farmaciamia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:farmaciamia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\clienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\clienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\medicamentoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\medicamentoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\medicamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\interfaces\\ireporterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\interfaces\\imedicamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\reporterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\repository\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\controllers\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\medicamentocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\clienteupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\clientecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\medicamentoupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\medicamentodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\reporteclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\medicamentodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\medicamentodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\farmaciamia_.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\reporteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\reporteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\login.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\views\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\reporteclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\reporteclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD2A1B-9FAE-4449-906C-6B9481310D70}|..\\FarmaciaMia_\\FarmaciaMia_.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia_\\models\\dto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\clientecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\clientecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\apiclient\\medicamentoapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:apiclient\\medicamentoapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\medicamentocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\medicamentocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\medicamentoupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\medicamentoupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\reporteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\reporteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\servicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\servicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\interfaces\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\interfaces\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\services\\interfaces\\ireporteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:services\\interfaces\\ireporteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\data\\procedimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:data\\procedimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\data\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:data\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dao\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dao\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dao\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dao\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dao\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dao\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\farmaciamia.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:farmaciamia.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\mappingconfing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:mappingconfing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dto\\clienteupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dto\\clienteupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\models\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:models\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dao\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dao\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|c:\\users\\usuario\\onedrive\\escritorio\\farmaciamia\\farmaciamia\\dao\\reportesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F377EF-6271-45E7-92AD-C96C331FE33B}|FarmaciaMia.csproj|solutionrelative:dao\\reportesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MedicamentoForm.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\MedicamentoForm.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\MedicamentoForm.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\MedicamentoForm.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\MedicamentoForm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:10:07.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MedicamentoForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\MedicamentoForm.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\MedicamentoForm.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\MedicamentoForm.cs [Design]",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\MedicamentoForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:07:36.827Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ClienteForm.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\ClienteForm.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ClienteForm.cs [Design]",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\ClienteForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:38:06.173Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteForm.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ClienteForm.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\ClienteForm.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ClienteForm.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\ClienteForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:42:46.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FarmaciaMia.csproj",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\FarmaciaMia.csproj",
+              "RelativeDocumentMoniker": "FarmaciaMia.csproj",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\FarmaciaMia.csproj",
+              "RelativeToolTip": "FarmaciaMia.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T00:25:59.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\MedicamentoRepository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\MedicamentoRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\MedicamentoRepository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\MedicamentoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:54:39.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IMedicamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IMedicamentoRepository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IMedicamentoRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IMedicamentoRepository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IMedicamentoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:52:50.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:45:35.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\Repository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Repository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:43:26.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IReporteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IReporteRepository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IReporteRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IReporteRepository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IReporteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:35:48.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:37:13.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReporteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\ReporteRepository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\ReporteRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\ReporteRepository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\ReporteRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:39:18.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\Repository\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:38:37.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MedicamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Controllers\\MedicamentoController.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Controllers\\MedicamentoController.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Controllers\\MedicamentoController.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Controllers\\MedicamentoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:25:27.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MedicamentoCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\MedicamentoCreateDTO.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\MedicamentoCreateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\MedicamentoCreateDTO.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\MedicamentoCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:22:40.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ClienteUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ClienteUpdateDTO.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\ClienteUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ClienteUpdateDTO.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\ClienteUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:32:53.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Controllers\\ApiClient.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Controllers\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Controllers\\ApiClient.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Controllers\\ApiClient.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:27:00.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ClienteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ClienteDTO.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\ClienteDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ClienteDTO.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\ClienteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:32:06.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClienteCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ClienteCreateDTO.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\ClienteCreateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ClienteCreateDTO.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\ClienteCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:28:36.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAwwEMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:59:09.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T01:06:08.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MedicamentoUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\MedicamentoUpdateDTO.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\MedicamentoUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\MedicamentoUpdateDTO.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\MedicamentoUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:23:21.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MedicamentoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\MedicamentoDTO.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\MedicamentoDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\MedicamentoDTO.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\MedicamentoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:21:32.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\App.config",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\App.config",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\App.config",
+              "RelativeToolTip": "..\\FarmaciaMia_\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-19T06:20:52.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReporteClienteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ReporteClienteDTO.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\ReporteClienteDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\ReporteClienteDTO.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\ReporteClienteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:34:31.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Program.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Program.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:11:11.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReporteForm.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ReporteForm.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\ReporteForm.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ReporteForm.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\ReporteForm.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAFMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:02:00.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MedicamentoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\MedicamentoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\MedicamentoDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\MedicamentoDTO.cs",
+              "RelativeToolTip": "DTO\\MedicamentoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:46:13.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FarmaciaMia_.csproj",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\FarmaciaMia_.csproj",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\FarmaciaMia_.csproj",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\FarmaciaMia_.csproj",
+              "RelativeToolTip": "..\\FarmaciaMia_\\FarmaciaMia_.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T03:25:38.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReporteForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ReporteForm.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\ReporteForm.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\ReporteForm.cs [Design]",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\ReporteForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:59:52.162Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\Login.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\Login.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwCUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T04:54:57.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\Login.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.cs [Design]",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T04:22:43.018Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.Designer.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\Login.Designer.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.Designer.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\Login.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:32:13.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login.resx",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.resx",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Views\\Login.resx",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Views\\Login.resx",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Views\\Login.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-19T05:32:18.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ClienteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ClienteDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ClienteDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ClienteDTO.cs",
+              "RelativeToolTip": "DTO\\ClienteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:43:55.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReporteClienteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ReporteClienteDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ReporteClienteDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ReporteClienteDTO.cs",
+              "RelativeToolTip": "DTO\\ReporteClienteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:47:29.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\LoginResponse.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:33:49.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\FarmaciaMia_\\Models\\DTO\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia_\\Models\\DTO\\LoginRequest.cs",
+              "RelativeToolTip": "..\\FarmaciaMia_\\Models\\DTO\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T03:33:14.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ClienteCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ClienteCreateDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ClienteCreateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ClienteCreateDTO.cs",
+              "RelativeToolTip": "DTO\\ClienteCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:43:21.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MedicamentoApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\ApiClient\\MedicamentoApiClient.cs",
+              "RelativeDocumentMoniker": "ApiClient\\MedicamentoApiClient.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\ApiClient\\MedicamentoApiClient.cs",
+              "RelativeToolTip": "ApiClient\\MedicamentoApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:39:02.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MedicamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\MedicamentoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MedicamentoController.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\MedicamentoController.cs",
+              "RelativeToolTip": "Controllers\\MedicamentoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:32:48.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MedicamentoCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\MedicamentoCreateDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\MedicamentoCreateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\MedicamentoCreateDTO.cs",
+              "RelativeToolTip": "DTO\\MedicamentoCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:30:33.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:24:33.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MedicamentoUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\MedicamentoUpdateDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\MedicamentoUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\MedicamentoUpdateDTO.cs",
+              "RelativeToolTip": "DTO\\MedicamentoUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:31:12.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ReporteController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\ReporteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReporteController.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\ReporteController.cs",
+              "RelativeToolTip": "Controllers\\ReporteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:25:21.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "Services\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:55:57.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:23:32.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:53:55.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\ClienteService.cs",
+              "RelativeToolTip": "Services\\ClienteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:52:51.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ReporteService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\ReporteService.cs",
+              "RelativeDocumentMoniker": "Services\\ReporteService.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\ReporteService.cs",
+              "RelativeToolTip": "Services\\ReporteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:54:32.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ServiceBase.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\ServiceBase.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceBase.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\ServiceBase.cs",
+              "RelativeToolTip": "Services\\ServiceBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:55:17.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\Interfaces\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUsuarioService.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\Interfaces\\IUsuarioService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:52:22.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\Interfaces\\IService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IService.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\Interfaces\\IService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:51:40.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IReporteService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\Interfaces\\IReporteService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IReporteService.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Services\\Interfaces\\IReporteService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IReporteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:50:43.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:37:18.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:49:01.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Procedimientos.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Data\\Procedimientos.cs",
+              "RelativeDocumentMoniker": "Data\\Procedimientos.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Data\\Procedimientos.cs",
+              "RelativeToolTip": "Data\\Procedimientos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:35:17.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Data\\Conexion.cs",
+              "RelativeDocumentMoniker": "Data\\Conexion.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Data\\Conexion.cs",
+              "RelativeToolTip": "Data\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:30:39.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UsuarioDAO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\UsuarioDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\UsuarioDAO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\UsuarioDAO.cs",
+              "RelativeToolTip": "DAO\\UsuarioDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:29:24.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ClienteDAO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\ClienteDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\ClienteDAO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\ClienteDAO.cs",
+              "RelativeToolTip": "DAO\\ClienteDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:27:32.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "DAO\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "DAO\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:26:39.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DTO\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\LoginRequest.cs",
+              "RelativeToolTip": "DTO\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:45:09.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "FarmaciaMia.http",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\FarmaciaMia.http",
+              "RelativeDocumentMoniker": "FarmaciaMia.http",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\FarmaciaMia.http",
+              "RelativeToolTip": "FarmaciaMia.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-19T01:06:06.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "MappingConfing.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\MappingConfing.cs",
+              "RelativeDocumentMoniker": "MappingConfing.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\MappingConfing.cs",
+              "RelativeToolTip": "MappingConfing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:57:06.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\UsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\UsuarioDTO.cs",
+              "RelativeToolTip": "DTO\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:47:12.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ProveedorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ProveedorDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ProveedorDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ProveedorDTO.cs",
+              "RelativeToolTip": "DTO\\ProveedorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:46:49.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "DTO\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\LoginResponse.cs",
+              "RelativeToolTip": "DTO\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:45:44.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ClienteUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ClienteUpdateDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ClienteUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DTO\\ClienteUpdateDTO.cs",
+              "RelativeToolTip": "DTO\\ClienteUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:44:27.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Proveedor.cs",
+              "RelativeDocumentMoniker": "Models\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Proveedor.cs",
+              "RelativeToolTip": "Models\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:38:43.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Medicamento.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Medicamento.cs",
+              "RelativeDocumentMoniker": "Models\\Medicamento.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Medicamento.cs",
+              "RelativeToolTip": "Models\\Medicamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:38:18.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:38:07.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "DAO\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\RepositoryBase.cs",
+              "RelativeToolTip": "DAO\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABRwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:30:06.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ReportesDAO.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\ReportesDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\ReportesDAO.cs",
+              "ToolTip": "C:\\Users\\usuario\\OneDrive\\Escritorio\\FarmaciaMia\\FarmaciaMia\\DAO\\ReportesDAO.cs",
+              "RelativeToolTip": "DAO\\ReportesDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:28:24.054Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
